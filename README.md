@@ -1,95 +1,110 @@
 <a id="top"></a>
 
-<h1 align="center">Hi, I'm Kelsey Saul 👋</h1>
+<a href="https://www.kelseysaul.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-dark.png" />
+    <img src="assets/brand/banner-light.png" alt="Kelsey Saul, product designer and full-stack developer. Figma to React to NestJS to Kotlin. Fleet, fintech and payments, Kenya." width="100%" />
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://www.kelseysaul.dev/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Lead+UI%2FUX+Designer;Full-Stack+Web+Developer;Figma+%E2%86%92+React+%E2%86%92+NestJS+%E2%86%92+Kotlin;Fleet-tracking+%7C+Fintech+%7C+Payments" alt="Lead UI/UX Designer, Full-Stack Web Developer, Figma to React to NestJS to Kotlin" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&pause=1200&color=7C5CFF&center=true&vCenter=true&width=640&lines=Fleet+tracking+for+600%2B+vehicles;M-Pesa%2C+Pesapal+and+Paystack+payments;SaaS+for+landlords%2C+guards+and+fleets;From+Figma+to+production%2C+web+and+mobile" alt="Fleet tracking for 600+ vehicles. M-Pesa, Pesapal and Paystack payments. SaaS for landlords, guards and fleets. From Figma to production, web and mobile." />
   </a>
 </p>
 
 <p align="center">
-  I design and build products end-to-end, from Figma prototypes to production React, NestJS and Kotlin apps, with a focus on fleet-tracking, fintech and payments tools for East African users.
+  <a href="https://www.kelseysaul.dev/"><img src="https://img.shields.io/badge/Portfolio-kelseysaul.dev-5B3EE6?style=for-the-badge&labelColor=161326" alt="Portfolio: kelseysaul.dev" /></a>
+  <a href="https://www.linkedin.com/in/kelsey-nakitare-72562b1a8/"><img src="https://img.shields.io/badge/LinkedIn-Kelsey_Saul-5B3EE6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161326" alt="LinkedIn" /></a>
+  <a href="https://www.kelseysaul.dev/pricing"><img src="https://img.shields.io/badge/Work_with_me-Pricing-FF6B5C?style=for-the-badge&labelColor=161326" alt="Work with me" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.kelseysaul.dev/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/kelsey-nakitare-72562b1a8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.kelseysaul.dev/pricing"><img src="https://img.shields.io/badge/Work_with_me-22C55E?style=for-the-badge&logo=handshake&logoColor=white" alt="Work with me" /></a>
-</p>
-
-<p align="center">
-  <a href="#featured-work"><b>Featured work</b></a> ·
-  <a href="#more-projects"><b>More projects</b></a> ·
-  <a href="#tech-stack"><b>Tech stack</b></a> ·
+  <a href="#featured-work"><b>Featured work</b></a> &nbsp;·&nbsp;
+  <a href="#in-motion"><b>In motion</b></a> &nbsp;·&nbsp;
+  <a href="#more-projects"><b>More projects</b></a> &nbsp;·&nbsp;
+  <a href="#tech-stack"><b>Tech stack</b></a> &nbsp;·&nbsp;
   <a href="#about-me"><b>About me</b></a>
 </p>
 
----
+<img src="assets/brand/divider.png" width="100%" alt="" />
 
 <a id="featured-work"></a>
 
-### 🧭 Featured work
+## Featured work
 
-<sub>Tap a project to jump to its screens, what I built and how it's put together.</sub>
+<sub>Products I designed and built end-to-end and run in production. Tap a card for screens, what I built and the architecture.</sub>
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <a href="#myboma"><img src="assets/myboma-hero.webp" alt="MyBoma" /></a>
-      <br /><a href="#myboma"><b>MyBoma</b></a>
-      <br /><sub>Property management SaaS</sub>
+    <td width="50%" align="center">
+      <a href="#myboma"><img src="assets/brand/card-myboma.webp" alt="MyBoma, property management SaaS" /></a>
+      <sub>Rent, tenants and repairs, paid by M-Pesa or bank</sub>
     </td>
-    <td align="center" width="33%">
-      <a href="#venus"><img src="venus-livemap.png" alt="Venus" /></a>
-      <br /><a href="#venus"><b>Venus</b></a>
-      <br /><sub>Fleet management, 600+ vehicles</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="#carpool"><img src="assets/carpool-v2-overview.webp" alt="Carpool" /></a>
-      <br /><a href="#carpool"><b>Carpool</b></a>
-      <br /><sub>Internal ride and fleet dispatch</sub>
+    <td width="50%" align="center">
+      <a href="#venus"><img src="assets/brand/card-venus.webp" alt="Venus, fleet management for 600+ vehicles" /></a>
+      <sub>Live map, fleet analytics and an AI assistant</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="#gregs-veld-safaris"><img src="greg.png" alt="Greg's Veld Safaris" /></a>
-      <br /><a href="#gregs-veld-safaris"><b>Greg's Veld Safaris</b></a>
-      <br /><sub>Safari booking platform</sub>
+      <a href="#carpool"><img src="assets/brand/card-carpool.webp" alt="Carpool, internal ride and fleet dispatch" /></a>
+      <sub>Ride requests, approvals and live, road-following tracking</sub>
     </td>
     <td align="center">
-      <a href="#trackalways-africa"><img src="Screenshot 2026-07-29 150206.png" alt="Trackalways Africa" /></a>
-      <br /><a href="#trackalways-africa"><b>Trackalways Africa</b></a>
-      <br /><sub>Telematics company website</sub>
+      <a href="#sentinel"><img src="assets/brand/card-sentinel.webp" alt="Sentinel, guard management SaaS" /></a>
+      <sub>Guard tracking, patrol verification and payroll-grade attendance</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="#gregs-veld-safaris"><img src="assets/brand/card-gregs.webp" alt="Greg's Veld Safaris, safari booking platform" /></a>
+      <sub>Safari discovery and booking for UK travellers</sub>
     </td>
     <td align="center">
-      <a href="#kenya-science-leadership-programme"><img src="Screenshot 2026-07-29 153756.png" alt="Kenya Science Leadership Programme" /></a>
-      <br /><a href="#kenya-science-leadership-programme"><b>KSLP</b></a>
-      <br /><sub>National programme web revamp</sub>
+      <a href="#scils"><img src="assets/brand/card-scils.webp" alt="SCILS, membership, events and payments platform" /></a>
+      <sub>Memberships, ticketed events, donations and admin</sub>
     </td>
   </tr>
 </table>
 
----
+<a id="in-motion"></a>
+
+## In motion
+
+<table>
+  <tr>
+    <td width="56%" align="center" valign="middle">
+      <a href="https://www.gregsveldtafrica.org/"><img src="assets/brand/demo-gregs.webp" alt="Greg's Veld Safaris website scrolling on a laptop" width="100%" /></a>
+      <br /><sub><b>Greg's Veld Safaris</b> · web</sub>
+    </td>
+    <td width="22%" align="center" valign="middle">
+      <a href="https://sentinel.trackalways.cloud/"><img src="assets/brand/demo-sentinel.webp" alt="Sentinel command dashboard on a phone" width="100%" /></a>
+      <br /><sub><b>Sentinel</b> · mobile</sub>
+    </td>
+    <td width="22%" align="center" valign="middle">
+      <a href="https://scils.co.ke"><img src="assets/brand/demo-scils.webp" alt="SCILS website on a phone" width="100%" /></a>
+      <br /><sub><b>SCILS</b> · mobile</sub>
+    </td>
+  </tr>
+</table>
+
+<img src="assets/brand/divider.png" width="100%" alt="" />
 
 <a id="myboma"></a>
 
-#### 🏠 [MyBoma · Property management for Kenyan landlords](https://myboma.org)
+### 🏠 [MyBoma](https://myboma.org) · Property management for Kenyan landlords
 
 <p>
-  <a href="https://myboma.org"><img src="https://img.shields.io/badge/Live-myboma.org-22C55E?style=flat-square" alt="Live at myboma.org" /></a>
-  <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Neon_Postgres-00E599?style=flat-square&logo=postgresql&logoColor=black" alt="Neon Postgres" />
-  <img src="https://img.shields.io/badge/M--Pesa_Daraja-4CAF50?style=flat-square" alt="M-Pesa Daraja" />
-  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
+  <a href="https://myboma.org"><img src="https://img.shields.io/badge/Live-myboma.org-5B3EE6?style=flat-square&labelColor=161326" alt="Live at myboma.org" /></a>
+  <img src="https://img.shields.io/badge/React_19-161326?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/Express-161326?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Neon_Postgres-161326?style=flat-square&logo=postgresql&logoColor=white" alt="Neon Postgres" />
+  <img src="https://img.shields.io/badge/M--Pesa_Daraja-161326?style=flat-square" alt="M-Pesa Daraja" />
+  <img src="https://img.shields.io/badge/Capacitor-161326?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
 </p>
 
 MyBoma helps Kenyan landlords, caretakers and letting agencies run their rentals from a phone. Landlords add buildings and units, invite tenants, invoice rent and utilities, and see who has paid at a glance, while rent goes straight to their own Paybill or bank account. It runs on the web and as Android and iOS apps.
-
-<p align="center">
-  <img src="assets/myboma-hero.webp" alt="MyBoma desktop home page: Manage your rentals" width="100%" />
-</p>
 
 <p align="center">
   <img src="assets/myboma-home.webp" alt="MyBoma mobile home page" width="19%" />
@@ -114,12 +129,12 @@ MyBoma helps Kenyan landlords, caretakers and letting agencies run their rentals
 </details>
 
 <details>
-<summary><b>🏗️ Architecture overview</b></summary>
+<summary><b>🏗️ Architecture</b></summary>
 
 <br/>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, sans-serif','fontSize':'15px','primaryColor':'#1f2233','primaryTextColor':'#e6e8f0','primaryBorderColor':'#3a3f5c','lineColor':'#6b7280','clusterBkg':'#16182400','clusterBorder':'#2a2e42','edgeLabelBackground':'#0d0f18'},'flowchart':{'curve':'basis','nodeSpacing':55,'rankSpacing':70,'padding':14}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Poppins, Segoe UI, sans-serif','fontSize':'15px','primaryColor':'#211a3d','primaryTextColor':'#ece8ff','primaryBorderColor':'#7c5cff','lineColor':'#8b84b8','edgeLabelBackground':'#161326'},'flowchart':{'curve':'basis','nodeSpacing':55,'rankSpacing':70,'padding':14}}}%%
 flowchart LR
     APP["📱 &nbsp;React app<br/><i>Web · Android · iOS</i>"]
     TENANT["👤 &nbsp;Tenant pays<br/><b>Paybill</b>"]
@@ -138,52 +153,55 @@ flowchart LR
     BFF --> R2
     BFF --> NOTIFY
 
-    classDef client fill:#1a2332,stroke:#2f81f7,stroke-width:2px,color:#dbeafe,rx:12,ry:12;
-    classDef rails fill:#1e2a1e,stroke:#4ade80,stroke-width:2px,color:#dcfce7,rx:12,ry:12;
-    classDef core fill:#2a1e2e,stroke:#e0234e,stroke-width:2px,color:#fce7f3,rx:12,ry:12;
-    classDef data fill:#1b2733,stroke:#38bdf8,stroke-width:2px,color:#e0f2fe,rx:12,ry:12;
-    classDef svc fill:#241b33,stroke:#a855f7,stroke-width:2px,color:#f3e8ff,rx:12,ry:12;
+    classDef violet fill:#211a3d,stroke:#7c5cff,stroke-width:2px,color:#ece8ff,rx:12,ry:12;
+    classDef magenta fill:#2a1730,stroke:#c04fb8,stroke-width:2px,color:#fbe7f7,rx:12,ry:12;
+    classDef coral fill:#2e1a1a,stroke:#ff6b5c,stroke-width:2px,color:#ffe6e2,rx:12,ry:12;
+    classDef lilac fill:#1d1b33,stroke:#a99ff0,stroke-width:2px,color:#e9e6ff,rx:12,ry:12;
+    classDef mint fill:#142822,stroke:#3ecf8e,stroke-width:2px,color:#dcfce7,rx:12,ry:12;
 
-    class APP,TENANT client;
-    class MPESA rails;
-    class BFF core;
-    class LEDGER,R2 data;
-    class CRON,NOTIFY svc;
+    class APP,TENANT violet;
+    class MPESA mint;
+    class BFF magenta;
+    class LEDGER,R2 lilac;
+    class CRON,NOTIFY coral;
 ```
 
 </details>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
----
-
 <a id="venus"></a>
 
-#### 🛰️ [Venus · Fleet management platform](https://venus.trackalways.cloud/live-map)
+### 🛰️ [Venus](https://venus.trackalways.cloud/live-map) · Fleet management platform
 
 <p>
-  <a href="https://venus.trackalways.cloud/live-map"><img src="https://img.shields.io/badge/Live-venus.trackalways.cloud-22C55E?style=flat-square" alt="Live at venus.trackalways.cloud" /></a>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Traccar_Cloud-1E88E5?style=flat-square" alt="Traccar Cloud" />
+  <a href="https://venus.trackalways.cloud/live-map"><img src="https://img.shields.io/badge/Live-venus.trackalways.cloud-5B3EE6?style=flat-square&labelColor=161326" alt="Live at venus.trackalways.cloud" /></a>
+  <img src="https://img.shields.io/badge/NestJS-161326?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" />
+  <img src="https://img.shields.io/badge/PostGIS-161326?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+  <img src="https://img.shields.io/badge/Redis-161326?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
+  <img src="https://img.shields.io/badge/Traccar_Cloud-161326?style=flat-square" alt="Traccar Cloud" />
   <img src="https://img.shields.io/badge/Closed_source-6B7280?style=flat-square" alt="Closed source" />
 </p>
 
 Venus is the customer-facing brand of the Fleetpro fleet management platform: a real-time system for tracking and managing 600+ vehicles, devices and drivers. I lead the design and development of "Venus OS", its cross-platform UI, including the live map with geofencing and POIs, fleet KM analytics, fuel, video and driver hubs, and **Venus AI**, an integrated assistant that lets operators query vehicle statuses in natural language. *(Closed source, happy to walk through the architecture.)*
+
+<details>
+<summary><b>🖼️ More screens</b></summary>
 
 <p align="center">
   <img src="venus-livemap.png" alt="Venus live map tracking 600+ vehicles across Kenya" width="49%" />
   <img src="venus-dashboard.png" alt="Venus dashboard with fleet KM summary and mileage breakdown" width="49%" />
 </p>
 
+</details>
+
 <details>
-<summary><b>🏗️ Architecture overview</b></summary>
+<summary><b>🏗️ Architecture</b></summary>
 
 <br/>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, sans-serif','fontSize':'15px','primaryColor':'#1f2233','primaryTextColor':'#e6e8f0','primaryBorderColor':'#3a3f5c','lineColor':'#6b7280','clusterBkg':'#16182400','clusterBorder':'#2a2e42','edgeLabelBackground':'#0d0f18'},'flowchart':{'curve':'basis','nodeSpacing':55,'rankSpacing':70,'padding':14}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Poppins, Segoe UI, sans-serif','fontSize':'15px','primaryColor':'#211a3d','primaryTextColor':'#ece8ff','primaryBorderColor':'#7c5cff','lineColor':'#8b84b8','edgeLabelBackground':'#161326'},'flowchart':{'curve':'basis','nodeSpacing':55,'rankSpacing':70,'padding':14}}}%%
 flowchart LR
     GPS["🚗 &nbsp;GPS / Telematics<br/><b>600+ Units</b>"]
     TRACCAR["📡 &nbsp;Traccar Cloud<br/><i>Ingestion</i>"]
@@ -202,45 +220,38 @@ flowchart LR
     AI ==> WEB
     API ==> WEB
 
-    classDef field fill:#1a2332,stroke:#2f81f7,stroke-width:2px,color:#dbeafe,rx:12,ry:12;
-    classDef ingest fill:#1e2a1e,stroke:#4ade80,stroke-width:2px,color:#dcfce7,rx:12,ry:12;
-    classDef core fill:#2a1e2e,stroke:#e0234e,stroke-width:2px,color:#fce7f3,rx:12,ry:12;
-    classDef ai fill:#241b33,stroke:#a855f7,stroke-width:2px,color:#f3e8ff,rx:12,ry:12;
-    classDef data fill:#1b2733,stroke:#38bdf8,stroke-width:2px,color:#e0f2fe,rx:12,ry:12;
-    classDef client fill:#332a1a,stroke:#fbbf24,stroke-width:2px,color:#fef3c7,rx:12,ry:12;
+    classDef violet fill:#211a3d,stroke:#7c5cff,stroke-width:2px,color:#ece8ff,rx:12,ry:12;
+    classDef magenta fill:#2a1730,stroke:#c04fb8,stroke-width:2px,color:#fbe7f7,rx:12,ry:12;
+    classDef coral fill:#2e1a1a,stroke:#ff6b5c,stroke-width:2px,color:#ffe6e2,rx:12,ry:12;
+    classDef lilac fill:#1d1b33,stroke:#a99ff0,stroke-width:2px,color:#e9e6ff,rx:12,ry:12;
+    classDef mint fill:#142822,stroke:#3ecf8e,stroke-width:2px,color:#dcfce7,rx:12,ry:12;
 
-    class GPS field;
-    class TRACCAR ingest;
-    class API,CACHE core;
-    class AI ai;
-    class PG,GIS data;
-    class WEB client;
+    class GPS violet;
+    class TRACCAR mint;
+    class API,CACHE magenta;
+    class AI coral;
+    class PG,GIS lilac;
+    class WEB violet;
 ```
 
 </details>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
----
-
 <a id="carpool"></a>
 
-#### 🚕 [Carpool · Internal ride and fleet system](https://carpool.trackalways.cloud)
+### 🚕 [Carpool](https://carpool.trackalways.cloud) · Internal ride and fleet system
 
 <p>
-  <a href="https://carpool.trackalways.cloud"><img src="https://img.shields.io/badge/Live-carpool.trackalways.cloud-22C55E?style=flat-square" alt="Live at carpool.trackalways.cloud" /></a>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  <a href="https://carpool.trackalways.cloud"><img src="https://img.shields.io/badge/Live-carpool.trackalways.cloud-5B3EE6?style=flat-square&labelColor=161326" alt="Live at carpool.trackalways.cloud" /></a>
+  <img src="https://img.shields.io/badge/Next.js-161326?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/NestJS-161326?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" />
+  <img src="https://img.shields.io/badge/PostGIS-161326?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+  <img src="https://img.shields.io/badge/Redis-161326?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
+  <img src="https://img.shields.io/badge/Android-161326?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" />
 </p>
 
 An Uber-style ride and fleet system for internal organisations: staff request transport, authorised teams approve requests and assign drivers and vehicles, and every trip is tracked live and kept for reporting. Built on a NestJS backend, PostgreSQL with PostGIS for spatial queries, Redis for caching and Traccar Cloud for telematics, with a Next.js web dashboard and an Android app.
-
-<p align="center">
-  <img src="assets/carpool-v2-overview.webp" alt="Carpool operations overview with pickups, approvals, transport queue, daily ride requests and fleet status" width="100%" />
-</p>
 
 <p align="center">
   <img src="assets/carpool-v2-mobile-overview.webp" alt="Carpool mobile overview with transport queue and fleet status" width="24%" />
@@ -263,12 +274,12 @@ An Uber-style ride and fleet system for internal organisations: staff request tr
 </details>
 
 <details>
-<summary><b>🏗️ Architecture overview</b></summary>
+<summary><b>🏗️ Architecture</b></summary>
 
 <br/>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, sans-serif','fontSize':'15px','primaryColor':'#1f2233','primaryTextColor':'#e6e8f0','primaryBorderColor':'#3a3f5c','lineColor':'#6b7280','clusterBkg':'#16182400','clusterBorder':'#2a2e42','edgeLabelBackground':'#0d0f18'},'flowchart':{'curve':'basis','nodeSpacing':60,'rankSpacing':70,'padding':14}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Poppins, Segoe UI, sans-serif','fontSize':'15px','primaryColor':'#211a3d','primaryTextColor':'#ece8ff','primaryBorderColor':'#7c5cff','lineColor':'#8b84b8','edgeLabelBackground':'#161326'},'flowchart':{'curve':'basis','nodeSpacing':60,'rankSpacing':70,'padding':14}}}%%
 flowchart TB
     WEB["🖥️ &nbsp;Web Dashboard"]
     MOBILE["📱 &nbsp;Mobile App"]
@@ -285,45 +296,106 @@ flowchart TB
     NEST --> RIDES
     NEST --> SPATIAL
 
-    classDef client fill:#1a2332,stroke:#2f81f7,stroke-width:2px,color:#dbeafe,rx:12,ry:12;
-    classDef core fill:#2a1e2e,stroke:#e0234e,stroke-width:2px,color:#fce7f3,rx:12,ry:12;
-    classDef svc fill:#241b33,stroke:#a855f7,stroke-width:2px,color:#f3e8ff,rx:12,ry:12;
-    classDef data fill:#1b2733,stroke:#38bdf8,stroke-width:2px,color:#e0f2fe,rx:12,ry:12;
+    classDef violet fill:#211a3d,stroke:#7c5cff,stroke-width:2px,color:#ece8ff,rx:12,ry:12;
+    classDef magenta fill:#2a1730,stroke:#c04fb8,stroke-width:2px,color:#fbe7f7,rx:12,ry:12;
+    classDef coral fill:#2e1a1a,stroke:#ff6b5c,stroke-width:2px,color:#ffe6e2,rx:12,ry:12;
+    classDef lilac fill:#1d1b33,stroke:#a99ff0,stroke-width:2px,color:#e9e6ff,rx:12,ry:12;
 
-    class WEB,MOBILE client;
-    class NEST core;
-    class REDIS,TRACCAR svc;
-    class RIDES,SPATIAL data;
+    class WEB,MOBILE violet;
+    class NEST magenta;
+    class REDIS,TRACCAR coral;
+    class RIDES,SPATIAL lilac;
 ```
 
 </details>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
----
+<a id="sentinel"></a>
+
+### 🛡️ [Sentinel](https://sentinel.trackalways.cloud/) · Guard management SaaS
+
+<p>
+  <a href="https://sentinel.trackalways.cloud/"><img src="https://img.shields.io/badge/Live-sentinel.trackalways.cloud-5B3EE6?style=flat-square&labelColor=161326" alt="Live at sentinel.trackalways.cloud" /></a>
+  <img src="https://img.shields.io/badge/React-161326?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Express-161326?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161326?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis_&_BullMQ-161326?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis and BullMQ" />
+  <img src="https://img.shields.io/badge/React_Native-161326?style=flat-square&logo=expo&logoColor=white" alt="React Native" />
+</p>
+
+Sentinel gives security companies one platform for their guards, sites and clients. Each company's data is isolated in the database itself, guards are tracked and verified on patrol in real time, and live clock events feed an attendance engine that payroll can trust.
+
+<details>
+<summary><b>✨ What I built</b></summary>
+
+<br />
+
+- **Multi-tenant SaaS** with tenant isolation enforced by PostgreSQL row-level security and role-based access across six account types.
+- **Real-time guard tracking and patrol verification** with GPS geofencing and server-sent events, plus an offline-first mobile client with idempotent sync for low-connectivity sites.
+- **Payroll-grade attendance engine** that computes rostered versus actual hours from live clock events with analytical SQL, with timesheet exports and an API for payroll.
+- **Operational dashboards** for admin consoles and client portals that turn attendance and patrol data into clear metrics.
+- **Hardened through security audits:** tenant isolation, session revocation and credential exposure fixes, CI, automated tests, and database backup and recovery.
+
+</details>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
 
 <a id="gregs-veld-safaris"></a>
 
-#### 🦁 [Greg's Veld Safaris · Safari booking platform](https://www.gregsveldtafrica.org/)
+### 🦁 [Greg's Veld Safaris](https://www.gregsveldtafrica.org/) · Safari booking platform
 
 <p>
-  <a href="https://www.gregsveldtafrica.org/"><img src="https://img.shields.io/badge/Live-gregsveldtafrica.org-22C55E?style=flat-square" alt="Live at gregsveldtafrica.org" /></a>
+  <a href="https://www.gregsveldtafrica.org/"><img src="https://img.shields.io/badge/Live-gregsveldtafrica.org-5B3EE6?style=flat-square&labelColor=161326" alt="Live at gregsveldtafrica.org" /></a>
 </p>
 
 A safari booking and travel platform built for Greg's Veld Safaris to help travellers, mostly from the UK, book safaris and vacations across Kenya. The system streamlines trip discovery and booking, showcasing curated safari packages and destinations with a polished, conversion-focused UI.
+
+<details>
+<summary><b>🖼️ More screens</b></summary>
 
 <p align="center">
   <img src="greg.png" alt="Greg's Veld Safaris booking platform homepage" width="49%" />
   <img src="greg1.png" alt="Greg's Veld Safaris safari packages and destinations" width="49%" />
 </p>
 
+</details>
+
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
----
+<a id="scils"></a>
+
+### 🎓 [SCILS](https://scils.co.ke) · Membership, events and payments platform
+
+<p>
+  <a href="https://scils.co.ke"><img src="https://img.shields.io/badge/Live-scils.co.ke-5B3EE6?style=flat-square&labelColor=161326" alt="Live at scils.co.ke" /></a>
+  <img src="https://img.shields.io/badge/Next.js_16-161326?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/PHP_8.1-161326?style=flat-square&logo=php&logoColor=white" alt="PHP 8.1" />
+  <img src="https://img.shields.io/badge/Neon_Postgres-161326?style=flat-square&logo=postgresql&logoColor=white" alt="Neon Postgres" />
+  <img src="https://img.shields.io/badge/Pesapal_&_M--Pesa-161326?style=flat-square" alt="Pesapal and M-Pesa" />
+</p>
+
+SCILS grew out of the Kenya Science Leadership Programme, which I had previously built a website for. As the programme became a society, I rebuilt the site into a platform that runs the organisation: researchers apply for and renew memberships, buy event tickets or attend free as members, donate and verify certificates, while staff manage members, events, check-in, campaigns and payments.
+
+<details>
+<summary><b>✨ What I built</b></summary>
+
+<br />
+
+- **Paid memberships** across five categories with applications, renewals, reminder emails and certificates anyone can check on a public verification page.
+- **Event ticketing** with guest and member tiers, Pesapal and M-Pesa checkout, emailed QR tickets and phone-camera check-in. Race-tested with 40 parallel connections: 150 buyers for 100 places sold exactly 100.
+- **State machines** for payments, memberships, renewals, registrations, donations, newsletters and events, each defined in one place.
+- **Admin dashboard** with owner and staff roles, an audit log, newsletter campaigns and event management, secured with signed tokens, Turnstile and rate limiting.
+
+</details>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+<img src="assets/brand/divider.png" width="100%" alt="" />
 
 <a id="more-projects"></a>
 
-### 🗂️ More projects
+## More projects
 
 <a id="trackalways-africa"></a>
 
@@ -345,7 +417,7 @@ Official web presence and digital branding for Trackalways Africa, designed and 
 
 #### [Kenya Science Leadership Programme](https://www.kenyascienceleadershipprogram.co.ke/)
 
-Web revamp and public-facing digital media assets for a national science leadership programme.
+Web revamp and public-facing digital media assets for a national science leadership programme, later rebuilt into the [SCILS](#scils) platform.
 
 <details>
 <summary><b>🖼️ View screenshots</b></summary>
@@ -371,17 +443,17 @@ A design studio and software venture landing page built with high-impact micro-i
 
 </details>
 
-#### Zipp · Payments super app
+#### [Zipp](https://github.com/KelseySaul/zipp) · Payments super app
 
-A Kenyan payments super app concept with a bold yellow, black and deep-blue brand: send to Zipp users or M-Pesa, Paybill and Till, QR payments, bills, travel booking, and **Palm Pay** palm-vein biometric authentication as its core differentiator. Designed mobile-first with Kotlin and Jetpack Compose in mind.
+A Kenyan payments super app with a bold yellow, black and deep-blue brand: send to Zipp users or M-Pesa, Paybill and Till, QR payments, bills, travel booking, and **Palm Pay** palm-vein biometric authentication as its core differentiator. Built natively for Android with Kotlin and Jetpack Compose.
 
 <details>
-<summary><b>🏗️ Architecture overview</b></summary>
+<summary><b>🏗️ Architecture</b></summary>
 
 <br/>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, sans-serif','fontSize':'15px','primaryColor':'#1f2233','primaryTextColor':'#e6e8f0','primaryBorderColor':'#3a3f5c','lineColor':'#6b7280','clusterBkg':'#16182400','clusterBorder':'#2a2e42','edgeLabelBackground':'#0d0f18'},'flowchart':{'curve':'basis','nodeSpacing':55,'rankSpacing':70,'padding':14}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Poppins, Segoe UI, sans-serif','fontSize':'15px','primaryColor':'#211a3d','primaryTextColor':'#ece8ff','primaryBorderColor':'#7c5cff','lineColor':'#8b84b8','edgeLabelBackground':'#161326'},'flowchart':{'curve':'basis','nodeSpacing':55,'rankSpacing':70,'padding':14}}}%%
 flowchart TB
     UI["📱 &nbsp;Compose UI<br/><i>Kotlin / Jetpack</i>"]
     PALM["🖐️ &nbsp;Palm Pay<br/><b>Palm-Vein Biometrics</b>"]
@@ -398,15 +470,15 @@ flowchart TB
     QR ==> MPESA
     BILLS ==> MPESA
 
-    classDef app fill:#332f1a,stroke:#facc15,stroke-width:2px,color:#fef9c3,rx:12,ry:12;
-    classDef bio fill:#241b33,stroke:#a855f7,stroke-width:2px,color:#f3e8ff,rx:12,ry:12;
-    classDef core fill:#1a2332,stroke:#2f81f7,stroke-width:2px,color:#dbeafe,rx:12,ry:12;
-    classDef rails fill:#1e2a1e,stroke:#4ade80,stroke-width:2px,color:#dcfce7,rx:12,ry:12;
+    classDef violet fill:#211a3d,stroke:#7c5cff,stroke-width:2px,color:#ece8ff,rx:12,ry:12;
+    classDef coral fill:#2e1a1a,stroke:#ff6b5c,stroke-width:2px,color:#ffe6e2,rx:12,ry:12;
+    classDef lilac fill:#1d1b33,stroke:#a99ff0,stroke-width:2px,color:#e9e6ff,rx:12,ry:12;
+    classDef mint fill:#142822,stroke:#3ecf8e,stroke-width:2px,color:#dcfce7,rx:12,ry:12;
 
-    class UI app;
-    class PALM bio;
-    class WALLET,QR,BILLS core;
-    class MPESA rails;
+    class UI violet;
+    class PALM coral;
+    class WALLET,QR,BILLS lilac;
+    class MPESA mint;
 ```
 
 </details>
@@ -421,14 +493,14 @@ Web and mobile recipe platform celebrating traditional African cuisine, database
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
----
+<img src="assets/brand/divider.png" width="100%" alt="" />
 
 <a id="tech-stack"></a>
 
-### 🧰 Tech stack
+## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,figma,nodejs,nestjs,express,postgres,supabase,redis,kotlin,git,github&perline=14" alt="React, Next.js, TypeScript, Tailwind, Figma, Node.js, NestJS, Express, PostgreSQL, Supabase, Redis, Kotlin, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=figma,react,nextjs,ts,tailwind,nodejs,nestjs,express,postgres,redis,supabase,kotlin,cloudflare,git&perline=14" alt="Figma, React, Next.js, TypeScript, Tailwind, Node.js, NestJS, Express, PostgreSQL, Redis, Supabase, Kotlin, Cloudflare, Git" />
 </p>
 
 <details>
@@ -438,21 +510,21 @@ Web and mobile recipe platform celebrating traditional African cuisine, database
 
 | Category | Technologies |
 | :--- | :--- |
-| **Frontend & Design** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
-| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) |
-| **Payments** | ![M-Pesa Daraja](https://img.shields.io/badge/M--Pesa_Daraja_API-4CAF50?style=for-the-badge&logo=safaricom&logoColor=white) ![Pesapal](https://img.shields.io/badge/Pesapal-1E3A8A?style=for-the-badge) ![Paystack](https://img.shields.io/badge/Paystack-00C3F7?style=for-the-badge&logo=paystack&logoColor=white) |
-| **Databases & Caching** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=00C485) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) |
-| **Mobile** | ![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=android&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white) |
-| **Maps & Telematics** | ![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white) ![Traccar](https://img.shields.io/badge/Traccar_Cloud-1E88E5?style=for-the-badge&logo=googlemaps&logoColor=white) |
-| **Deployment & Tools** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
+| **Design & Frontend** | ![Figma](https://img.shields.io/badge/Figma-161326?style=for-the-badge&logo=figma&logoColor=F24E1E) ![React](https://img.shields.io/badge/React-161326?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-161326?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-161326?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161326?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC) |
+| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-161326?style=for-the-badge&logo=node.js&logoColor=5FA04E) ![NestJS](https://img.shields.io/badge/NestJS-161326?style=for-the-badge&logo=nestjs&logoColor=E0234E) ![Express](https://img.shields.io/badge/Express-161326?style=for-the-badge&logo=express&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-161326?style=for-the-badge&logo=php&logoColor=777BB4) |
+| **Payments** | ![M-Pesa Daraja](https://img.shields.io/badge/M--Pesa_Daraja-161326?style=for-the-badge) ![Pesapal](https://img.shields.io/badge/Pesapal-161326?style=for-the-badge) ![Paystack](https://img.shields.io/badge/Paystack-161326?style=for-the-badge&logo=paystack&logoColor=00C3F7) |
+| **Data & Caching** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161326?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![PostGIS](https://img.shields.io/badge/PostGIS-161326?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-161326?style=for-the-badge&logo=redis&logoColor=DC382D) ![Supabase](https://img.shields.io/badge/Supabase-161326?style=for-the-badge&logo=supabase&logoColor=3ECF8E) |
+| **Mobile** | ![Kotlin](https://img.shields.io/badge/Kotlin-161326?style=for-the-badge&logo=kotlin&logoColor=7F52FF) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-161326?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4) ![Capacitor](https://img.shields.io/badge/Capacitor-161326?style=for-the-badge&logo=capacitor&logoColor=119EFF) ![React Native](https://img.shields.io/badge/React_Native-161326?style=for-the-badge&logo=react&logoColor=61DAFB) |
+| **Maps & Telematics** | ![Mapbox](https://img.shields.io/badge/Mapbox-161326?style=for-the-badge&logo=mapbox&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-161326?style=for-the-badge&logo=leaflet&logoColor=199900) ![Traccar](https://img.shields.io/badge/Traccar_Cloud-161326?style=for-the-badge) ![OSRM](https://img.shields.io/badge/OSRM-161326?style=for-the-badge) |
+| **Infrastructure** | ![Cloudflare](https://img.shields.io/badge/Cloudflare-161326?style=for-the-badge&logo=cloudflare&logoColor=F38020) ![Vercel](https://img.shields.io/badge/Vercel-161326?style=for-the-badge&logo=vercel&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-161326?style=for-the-badge&logo=neon&logoColor=00E599) ![Git](https://img.shields.io/badge/Git-161326?style=for-the-badge&logo=git&logoColor=F05032) |
 
 </details>
 
----
+<img src="assets/brand/divider.png" width="100%" alt="" />
 
 <a id="about-me"></a>
 
-### 👋 About me
+## About me
 
 - 🏀 Competitive basketball player when I'm away from the keyboard
 - 🎓 BSc in Business Information Technology, Kabarak University
@@ -460,7 +532,7 @@ Web and mobile recipe platform celebrating traditional African cuisine, database
 - 💬 Ask me about UI/UX systems, React state management, M-Pesa integrations, or Kotlin/Compose workflows
 
 <p align="center">
-  <a href="https://www.kelseysaul.dev/contact"><img src="https://img.shields.io/badge/Start_a_project-000000?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Start a project" /></a>
+  <a href="https://www.kelseysaul.dev/contact"><img src="https://img.shields.io/badge/Start_a_project-kelseysaul.dev%2Fcontact-FF6B5C?style=for-the-badge&labelColor=161326" alt="Start a project" /></a>
 </p>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
