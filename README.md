@@ -7,7 +7,11 @@
 
 I design and build products end to end, from Figma prototypes to production web and mobile apps. Most of my work is fleet tracking, fintech and payments software for East African businesses, built with React, Next.js, NestJS, PostgreSQL and Kotlin.
 
-**[Portfolio](https://www.kelseysaul.dev/)** · **[LinkedIn](https://www.linkedin.com/in/kelsey-nakitare-72562b1a8/)** · **[Start a project](https://www.kelseysaul.dev/contact)**
+<p>
+  <a href="https://www.kelseysaul.dev/"><img src="https://img.shields.io/badge/Portfolio-kelseysaul.dev-18181B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: kelseysaul.dev" /></a>
+  <a href="https://www.linkedin.com/in/kelsey-nakitare-72562b1a8/"><img src="https://img.shields.io/badge/LinkedIn-Kelsey_Saul-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Kelsey Saul" /></a>
+  <a href="https://www.kelseysaul.dev/contact"><img src="https://img.shields.io/badge/Start_a_project-Get_in_touch-16A34A?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Start a project" /></a>
+</p>
 
 ## Selected work
 
@@ -63,6 +67,22 @@ I design and build products end to end, from Figma prototypes to production web 
   </tr>
 </table>
 
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,react,nextjs,ts,tailwind,nodejs,nestjs,express,postgres,redis,supabase,kotlin,cloudflare,git&perline=14" alt="Figma, React, Next.js, TypeScript, Tailwind, Node.js, NestJS, Express, PostgreSQL, Redis, Supabase, Kotlin, Cloudflare, Git" />
+</p>
+
+| | |
+| :--- | :--- |
+| **Design and frontend** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=for-the-badge&logo=tailwindcss&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=for-the-badge&logo=supabase&logoColor=3ECF8E) ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black) |
+| **Mobile** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) |
+| **Payments** | ![M-Pesa Daraja](https://img.shields.io/badge/M--Pesa_Daraja-4CAF50?style=for-the-badge) ![Pesapal](https://img.shields.io/badge/Pesapal-1E3A8A?style=for-the-badge) ![Paystack](https://img.shields.io/badge/Paystack-0BA4DB?style=for-the-badge&logo=paystack&logoColor=white) |
+| **Maps and telematics** | ![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white) ![Traccar](https://img.shields.io/badge/Traccar-1E88E5?style=for-the-badge) ![OSRM](https://img.shields.io/badge/OSRM-475569?style=for-the-badge) |
+| **Infrastructure** | ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
+
 ---
 
 <a id="myboma"></a>
@@ -94,10 +114,10 @@ MyBoma helps Kenyan landlords, caretakers and letting agencies run their rentals
 
 </details>
 
-<details>
-<summary><b>Architecture</b></summary>
+**Architecture**
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Helvetica, Arial, sans-serif','fontSize':'14px','primaryTextColor':'#0f172a','lineColor':'#94a3b8','edgeLabelBackground':'#f8fafc','tertiaryTextColor':'#0f172a'}}}%%
 flowchart LR
     APP["React app<br/>web, Android, iOS"] --> BFF["Express<br/>web and mobile BFFs"]
     TENANT["Tenant pays Paybill"] --> MPESA["Safaricom Daraja"]
@@ -106,9 +126,18 @@ flowchart LR
     CRON["Daily cron"] --> BFF
     BFF --> R2["Cloudflare R2"]
     BFF --> NOTIFY["Email and SMS"]
-```
 
-</details>
+    classDef client fill:#e0f2fe,stroke:#0284c7,stroke-width:1.5px,color:#0f172a;
+    classDef api fill:#ffe4e6,stroke:#e11d48,stroke-width:1.5px,color:#0f172a;
+    classDef data fill:#dcfce7,stroke:#16a34a,stroke-width:1.5px,color:#0f172a;
+    classDef ext fill:#fef3c7,stroke:#d97706,stroke-width:1.5px,color:#0f172a;
+    classDef misc fill:#f1f5f9,stroke:#64748b,stroke-width:1.5px,color:#0f172a;
+    class APP,TENANT client;
+    class BFF api;
+    class LEDGER,R2 data;
+    class MPESA ext;
+    class CRON,NOTIFY misc;
+```
 
 <a id="venus"></a>
 
@@ -128,10 +157,10 @@ Venus is the customer-facing brand of the Fleetpro fleet management platform, a 
 
 </details>
 
-<details>
-<summary><b>Architecture</b></summary>
+**Architecture**
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Helvetica, Arial, sans-serif','fontSize':'14px','primaryTextColor':'#0f172a','lineColor':'#94a3b8','edgeLabelBackground':'#f8fafc','tertiaryTextColor':'#0f172a'}}}%%
 flowchart LR
     GPS["GPS units<br/>600+ vehicles"] --> TRACCAR["Traccar Cloud<br/>ingestion"]
     TRACCAR --> API["NestJS API"]
@@ -141,9 +170,17 @@ flowchart LR
     API --> AI["Venus AI<br/>natural-language queries"]
     API --> WEB["Venus OS<br/>live map and analytics"]
     AI --> WEB
-```
 
-</details>
+    classDef client fill:#e0f2fe,stroke:#0284c7,stroke-width:1.5px,color:#0f172a;
+    classDef api fill:#ffe4e6,stroke:#e11d48,stroke-width:1.5px,color:#0f172a;
+    classDef data fill:#dcfce7,stroke:#16a34a,stroke-width:1.5px,color:#0f172a;
+    classDef ext fill:#fef3c7,stroke:#d97706,stroke-width:1.5px,color:#0f172a;
+    classDef misc fill:#f1f5f9,stroke:#64748b,stroke-width:1.5px,color:#0f172a;
+    class WEB client;
+    class API,AI api;
+    class PG,GIS,CACHE data;
+    class GPS,TRACCAR ext;
+```
 
 <a id="carpool"></a>
 
@@ -172,10 +209,10 @@ A ride and fleet system for organisations that run their own vehicles. Staff req
 
 </details>
 
-<details>
-<summary><b>Architecture</b></summary>
+**Architecture**
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Helvetica, Arial, sans-serif','fontSize':'14px','primaryTextColor':'#0f172a','lineColor':'#94a3b8','edgeLabelBackground':'#f8fafc','tertiaryTextColor':'#0f172a'}}}%%
 flowchart TB
     WEB["Web dashboard"] --> NEST["NestJS API"]
     MOBILE["Android app"] --> NEST
@@ -183,9 +220,17 @@ flowchart TB
     NEST --> TRACCAR["Traccar Cloud<br/>telematics"]
     NEST --> RIDES[("Ride requests")]
     NEST --> SPATIAL[("PostGIS<br/>spatial queries")]
-```
 
-</details>
+    classDef client fill:#e0f2fe,stroke:#0284c7,stroke-width:1.5px,color:#0f172a;
+    classDef api fill:#ffe4e6,stroke:#e11d48,stroke-width:1.5px,color:#0f172a;
+    classDef data fill:#dcfce7,stroke:#16a34a,stroke-width:1.5px,color:#0f172a;
+    classDef ext fill:#fef3c7,stroke:#d97706,stroke-width:1.5px,color:#0f172a;
+    classDef misc fill:#f1f5f9,stroke:#64748b,stroke-width:1.5px,color:#0f172a;
+    class WEB,MOBILE client;
+    class NEST api;
+    class RIDES,SPATIAL,REDIS data;
+    class TRACCAR ext;
+```
 
 <a id="sentinel"></a>
 
@@ -255,18 +300,6 @@ SCILS grew out of the Kenya Science Leadership Programme, which I had previously
 | [Zipp](https://github.com/KelseySaul/zipp) | Kenyan payments super app with palm-vein biometric authentication. Native Android in Kotlin and Jetpack Compose. |
 | [Home Matchmaker](https://realestate-nu-gray.vercel.app/) | Student housing app with swipe-to-match discovery and M-Pesa payments. |
 | [AfriFood](https://afrifood.vercel.app/) | Recipe platform for traditional African cuisine, built on Supabase. |
-
-## Tools
-
-| | |
-| :--- | :--- |
-| **Design and frontend** | Figma, React, Next.js, TypeScript, Tailwind CSS |
-| **Backend** | Node.js, NestJS, Express, PHP |
-| **Data** | PostgreSQL, PostGIS, Redis, Supabase, Neon |
-| **Mobile** | Kotlin, Jetpack Compose, Capacitor, React Native |
-| **Payments** | M-Pesa Daraja, Pesapal, Paystack |
-| **Maps and telematics** | Mapbox, Leaflet, Traccar, OSRM |
-| **Infrastructure** | Cloudflare, Vercel, Linux VPS, Git |
 
 ## About
 
